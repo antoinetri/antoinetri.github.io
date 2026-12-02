@@ -1,9 +1,9 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: Antoine Triantafyllou
+position: Professor (Associate)
+affiliation: Lyon Geology Lab - Univeristy Lyon 1
+affiliation_link: https://lgltpe.fr/
+email: Antoine.Triantafyllou (at) univ-lyon1.fr
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -13,11 +13,10 @@ canonical: https://minimal-light-theme.yliu.me/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+google_scholar: https://scholar.google.com/citations?user=jGgRiCIAAAAJ&hl=fr
+cv_link: https://antoinetri.github.io/
+github_link: https://antoinetri.github.io/
+linkedin: https://www.linkedin.com/in/antoine-triantafyllou-42a89547/
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
